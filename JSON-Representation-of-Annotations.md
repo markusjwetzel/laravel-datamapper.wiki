@@ -1,6 +1,6 @@
 The annotations of a class are compiled to a PHP array first. The equivalent JSON representation would look like the following:
 
-```json
+```javascript
 {
     'table': 'user',
     'timestamps': true|false,
