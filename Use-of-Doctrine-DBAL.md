@@ -21,6 +21,5 @@ As we have already pointed out Laravel also uses Doctrine DBAL, so these column 
 
 If you have to use one of the unsupported column types, please have a look at the following resources to implement a custom column type in Doctrine DBAL:
 
-http://doctrine-orm.readthedocs.org/en/latest/cookbook/mysql-enums.html (implementing ENUM column type)
-
-http://doctrine-orm.readthedocs.org/en/latest/cookbook/custom-mapping-types.html
+- http://doctrine-orm.readthedocs.org/en/latest/cookbook/mysql-enums.html (implementing ENUM column type)
+- http://doctrine-orm.readthedocs.org/en/latest/cookbook/custom-mapping-types.html
