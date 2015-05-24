@@ -24,3 +24,9 @@ If you have to use one of the unsupported column types, please have a look at th
 
 - http://doctrine-orm.readthedocs.org/en/latest/cookbook/mysql-enums.html (implementing ENUM column type)
 - http://doctrine-orm.readthedocs.org/en/latest/cookbook/custom-mapping-types.html
+
+## More information
+
+You can get more information about the supported column types by Doctrine DBAL in the Doctrine DBAL docs:
+
+- http://doctrine-dbal.readthedocs.org/en/latest/reference/types.html
