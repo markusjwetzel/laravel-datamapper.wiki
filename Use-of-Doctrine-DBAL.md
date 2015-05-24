@@ -3,7 +3,7 @@ This package uses Doctrine DBAL (instead of the Laravel Schema Builder) for crea
 ## Why Doctrine DBAL over Laravel Schema Builder?
 
 The Laravel Schema Builder only offers the `change()` function to update only a specific column, but without updating indexes. Doctrine DBAL offers the `diffTable()` function to compare an old database schema with a new one. This makes it very easy to update an existing database table. We can update all columns (and its indexes) of a table with one function.
-Furthermore the Laravel Schema Builder uses Doctrine DBAL for the `change()` function, so Doctrine DBAL is already used by Laravel and we only have to extend the Laravel implementation of Doctrine DBAL.
+Furthermore the Laravel Schema Builder wraps Doctrine DBAL for the `change()` function, so Doctrine DBAL is already used by Laravel and we only have to extend the Laravel implementation of Doctrine DBAL.
 
 ## Unsupported column types
 
