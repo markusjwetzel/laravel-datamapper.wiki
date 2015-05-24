@@ -9,13 +9,12 @@ Furthermore the Laravel Schema Builder wraps Doctrine DBAL for the `change()` fu
 
 We try to support all column types defined by the Laravel Schema Builder. Unfortunately there are a few columns that are not supported by Doctrine DBAL. By now you cannot use the following column types with annotations:
 
-- `char`
 - `enum`
 - `double`
 - `json`
 - `jsonb`
 
-As we have already pointed out Laravel also uses Doctrine DBAL, so these column types are not supported by the `change()` function, too. In Addition the `change()` function does not support the `timestamp` column type.
+As we have already pointed out Laravel also uses Doctrine DBAL, so these column types are not supported by the `change()` function, too. In Addition the `change()` function does not support the `timestamp` and `char` column types.
 
 ## Adding custom column types
 
