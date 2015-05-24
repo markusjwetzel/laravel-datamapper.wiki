@@ -7,7 +7,7 @@ Furthermore the Laravel Schema Builder uses Doctrine DBAL for the `change()` fun
 
 ## Unsupported column types
 
-We try to support all column types defined by the Laravel Schema Builder. Unfortunately there are a few columns that are not supported by Doctrine DBAL. By now you cannot use the following column types with the annotations:
+We try to support all column types defined by the Laravel Schema Builder. Unfortunately there are a few columns that are not supported by Doctrine DBAL. By now you cannot use the following column types with annotations:
 
 - `char`
 - `enum`
