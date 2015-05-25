@@ -4,6 +4,38 @@ We tried to create annotations that are as close as possible to the Laravel Sche
 
 ### Attribute
 
+Annotation | Description
+--- | ---
+BigIncrements |
+BigInteger |
+Binary |
+Boolean |
+Char | Optional option `length`.
+Date |
+DateTime |
+Decimal | Options `scale` and `precision`.
+Float |
+Increments |
+Integer |
+LongText |
+MediumText |
+SmallInteger |
+String | Optional option `length`.
+Text |
+Time |
+
 ### Embedded Class
 
 ### Relation
+
+Annotation | Description
+--- | ---
+BelongsTo | Create column `{relatedname}_id`.
+BelongsToMany | Create pivot table with columns `{relatedname}_id` and `{thisname}_id`.
+HasMany |
+HasManyThrough |
+HasOne |
+MorphMany |
+MorphOne |
+MorphTo | Create columns `{morphname}_id` and `{morphname}_type`.
+MorphToMany | Create pivot table with columns `{morphname}_id`, `{morphname}_type` and `{thisname}_id`.
