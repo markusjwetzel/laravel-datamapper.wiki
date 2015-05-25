@@ -1,3 +1,5 @@
+```Notice: This article is only relevant if you want to extend this package.```
+
 This package uses Doctrine DBAL (instead of the Laravel Schema Builder) for creating, updating and dropping database tables.
 
 ### Why Doctrine DBAL over Laravel Schema Builder?
