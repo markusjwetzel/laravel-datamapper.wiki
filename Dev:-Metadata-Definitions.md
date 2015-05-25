@@ -1,3 +1,5 @@
+```Notice: This article is only relevant if you want to extend this package.```
+
 The annotations of a class are compiled to a PHP array first. The equivalent JSON representation would look like the following:
 
 ```javascript
