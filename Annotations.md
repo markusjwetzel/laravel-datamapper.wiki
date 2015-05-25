@@ -1,9 +1,9 @@
 We tried to create annotations that are as close as possible to the Laravel Schema Builder and Eloquent syntax.
 
-### Class Annotations
+### Entity
 
-### Attribute Annotations
+### Attribute
 
-### Embedded Class Annotations
+### Embedded Class
 
-### Relation Annotations
+### Relation
