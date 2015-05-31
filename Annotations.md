@@ -7,21 +7,23 @@ Annotation | Description
 `@Entity` |
 `@Embeddable` |
 `@Versionable` |
-`@Table` |
+`@Table` | `name`
 `@SoftDeletes` |
 `@Timestamps` |
-`@Hidden` |
-`@Visible` |
-`@Fillable` |
-`@Guarded` |
-`@Touches` |
-`@With` | ???
-`@MorphClass` | ???
+`@Hidden` | `attributes`
+`@Visible` | `attributes`
+`@Fillable` | `attributes`
+`@Guarded` | `attributes`
+`@Touches` | `relations`
+`@With` | `relations` ???
+`@MorphClass` | `name` ???
 
 ### Property Annotations
 
 Annotation | Description
 --- | ---
+`@Id` |
+`@GeneratedValue` | `strategy`
 `@Embedded` |
 `@Versioned` |
 
