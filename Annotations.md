@@ -14,8 +14,8 @@ Annotation | Description
 `@Visible` | `attributes`
 `@Fillable` | `attributes`
 `@Guarded` | `attributes`
-`@Touches` | `relations`
 `@Dates` | `attributes` not supported yet / derived from `@Attribute`?
+`@Touches` | `relations`
 `@Casts` | `attributes` not supported yet / derived from `@Attribute`?
 `@With` | `relations` not supported yet
 `@MorphClass` | `name` not supported yet
