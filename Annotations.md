@@ -15,8 +15,10 @@ Annotation | Description
 `@Fillable` | `attributes`
 `@Guarded` | `attributes`
 `@Touches` | `relations`
-`@With` | `relations` ???
-`@MorphClass` | `name` ???
+`@Dates` | `attributes` not supported yet / derived from `@Attribute`?
+`@Casts` | `attributes` not supported yet / derived from `@Attribute`?
+`@With` | `relations` not supported yet
+`@MorphClass` | `name` not supported yet
 
 ### Property Annotations
 
