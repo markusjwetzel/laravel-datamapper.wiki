@@ -1,3 +1,5 @@
+Basically there are three commands (`schema:create`, `schema:update` and `schema:drop`) for create, update and drop a database schema and cached entity models. All three commands are described in detail below:
+
 ### Command `schema:create`
 
 This command will create the database schema (i. e. all database tables) and all cached entity models. So this is the only command you have to run before you can use the advantages of Laravel Datamapper.
