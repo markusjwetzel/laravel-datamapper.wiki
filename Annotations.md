@@ -12,8 +12,6 @@ Annotation | Description
 `@Timestamps` |
 `@Hidden` | `attributes`
 `@Visible` | `attributes`
-`@Fillable` | `attributes`
-`@Guarded` | `attributes`
 `@Dates` | `attributes` not supported yet / derived from `@Attribute`?
 `@Touches` | `relations`
 `@Casts` | `attributes` not supported yet / derived from `@Attribute`?
