@@ -24,8 +24,6 @@ Annotation | Description
 
 Annotation | Description
 --- | ---
-`@Id` |
-`@GeneratedValue` | `strategy`
 `@Embedded` |
 `@Versioned` |
 
