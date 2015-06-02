@@ -6,7 +6,7 @@ This command will create the database schema (i. e. all database tables) and all
 
 Options:
 - `--class={classname}`: Only will create the database schema and model for the given entity class.
-- `--sql`: This option outputs the SQL queries.
+- `--dump-sql`: This option outputs the SQL queries.
 
 ### Command `schema:update`
 
@@ -14,7 +14,7 @@ This command will update the existing database schema (i. e. all existing databa
 
 Options:
 - `--class={classname}`: Only will update the database schema and model for the given entity class.
-- `--sql`: This option outputs the SQL queries.
+- `--dump-sql`: This option outputs the SQL queries.
 - `--save-mode`: When this option is enabled already existing tables and models will not deleted.
 
 ### Command `schema:drop`
@@ -22,4 +22,4 @@ Options:
 This command will delete the existing database schema (i. e. all existing database tables that belong to an entity) and all cached entity models.
 
 Options:
-- `--sql`: This option outputs the SQL queries.
+- `--dump-sql`: This option outputs the SQL queries.
