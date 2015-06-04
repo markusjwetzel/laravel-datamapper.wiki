@@ -1,6 +1,6 @@
 There are two ways to create entities and value objects with Laravel Datamapper:
 
-### Extending abstract classes
+### 1. Extending abstract classes
 
 _This is recommended, because by extending the abstract classes we don't have to use PHP's ReflectionClass. PHP's ReflectionClass can slow down the performance drastically when using large datasets._
 
@@ -36,7 +36,7 @@ class User extends BaseEntity {
 }
 ```
 
-### Using Plain Old PHP Objects
+### 2. Using Plain Old PHP Objects
 
 #### Example
 
