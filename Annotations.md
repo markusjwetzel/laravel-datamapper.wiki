@@ -32,7 +32,7 @@ Annotation | Description
 Annotation | Description
 --- | ---
 `bigIncrements` |
-`bigInteger` |
+`bigInteger` | Optional option `nullable` and `autoIncrement`.
 `binary` |
 `boolean` |
 `char` | Optional option `length`.
@@ -41,10 +41,10 @@ Annotation | Description
 `decimal` | Options `scale` and `precision`.
 `float` |
 `increments` |
-`integer` |
+`integer` | Optional option `nullable` and `autoIncrement`.
 `longText` |
 `mediumText` |
-`smallInteger` |
+`smallInteger` | Optional option `nullable` and `autoIncrement`.
 `string` | Optional option `length`.
 `text` |
 `time` |
