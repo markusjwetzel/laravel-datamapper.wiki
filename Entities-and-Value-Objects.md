@@ -36,6 +36,27 @@ class User extends BaseEntity {
 }
 ```
 
+```php
+<?php namespace Examunity\Test;
+
+use Wetzel\Datamapper\Annotations as ORM;
+use Wetzel\Datamapper\Support\ValueObject;
+
+/**
+ * @ORM\Embeddable
+ */
+class Email extends ValueObject {
+
+    /**
+     * Test var
+     * 
+     * @ORM\Attribute(type="string")
+     */
+    protected $email;
+
+}
+```
+
 ### 2. Using Plain Old PHP Objects
 
 #### Example
@@ -63,6 +84,26 @@ class User {
 
     /**
      * @ORM\Embedded(class="Examunity\Test\Email")
+     */
+    private $email;
+
+}
+```
+
+```php
+<?php namespace Examunity\Test;
+
+use Wetzel\Datamapper\Annotations as ORM;
+
+/**
+ * @ORM\Embeddable
+ */
+class Email {
+
+    /**
+     * Test var
+     * 
+     * @ORM\Attribute(type="string")
      */
     private $email;
 
