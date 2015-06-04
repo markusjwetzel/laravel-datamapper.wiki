@@ -22,41 +22,43 @@ Annotation | Description
 
 Annotation | Description
 --- | ---
+`@Attribute` |
 `@Embedded` |
+`@Relation` |
 `@Versioned` |
 
 #### Attributes
 
 Annotation | Description
 --- | ---
-`@BigIncrements` |
-`@BigInteger` |
-`@Binary` |
-`@Boolean` |
-`@Char` | Optional option `length`.
-`@Date` |
-`@DateTime` |
-`@Decimal` | Options `scale` and `precision`.
-`@Float` |
-`@Increments` |
-`@Integer` |
-`@LongText` |
-`@MediumText` |
-`@SmallInteger` |
-`@String` | Optional option `length`.
-`@Text` |
-`@Time` |
+`bigIncrements` |
+`bigInteger` |
+`binary` |
+`boolean` |
+`char` | Optional option `length`.
+`date` |
+`dateTime` |
+`decimal` | Options `scale` and `precision`.
+`float` |
+`increments` |
+`integer` |
+`longText` |
+`mediumText` |
+`smallInteger` |
+`string` | Optional option `length`.
+`text` |
+`time` |
 
 #### Relations
 
 Annotation | Description
 --- | ---
-`@BelongsTo` | Create column `{relatedname}_id`.
-`@BelongsToMany` | Create pivot table with columns `{relatedname}_id` and `{thisname}_id`.
-`@HasMany` |
-`@HasManyThrough` |
-`@HasOne` |
-`@MorphMany` |
-`@MorphOne` |
-`@MorphTo` | Create columns `{morphname}_id` and `{morphname}_type`.
-`@MorphToMany` | Create pivot table with columns `{morphname}_id`, `{morphname}_type` and `{thisname}_id`.
+`belongsTo` | Parameters: `related`, `foreignKey = null`, `otherKey = null`, `relation = null`.<br>Auto-create column `{relatedname}_id`.
+`belongsToMany` | Parameters: `related`, `table = null`, `foreignKey = null`, `otherKey = null`, `relation = null`.<br>Auto-create pivot table with columns `{relatedname}_id` and `{thisname}_id`.
+`hasMany` | Parameters: `related`, `foreignKey = null`, `localKey = null`.
+`hasManyThrough` | Parameters: `related`, `through`, `firstKey = null`, `secondKey = null`.
+`hasOne` | Parameters: `related`, `foreignKey = null`, `localKey = null`.
+`morphMany` | Parameters: `related`, `name`, `type = null`, `id = null`, `localKey = null`.
+`morphOne` | Parameters: `related`, `name`, `type = null`, `id = null`, `localKey = null`
+`morphTo` | Parameters: `name = null`, `type = null`, `id = null`.<br>Auto-create columns `{morphname}_id` and `{morphname}_type`.
+`morphToMany` | Parameters: `related`, `name`, `table = null`, `foreignKey = null`, `otherKey = null`, `inverse = false`.<br>Auto-create pivot table with columns `{morphname}_id`, `{morphname}_type` and `{thisname}_id`.
