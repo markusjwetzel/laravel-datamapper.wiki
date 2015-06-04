@@ -37,7 +37,7 @@ class User extends BaseEntity {
 ```
 
 ```php
-<?php namespace Examunity\Test;
+<?php namespace Acme;
 
 use Wetzel\Datamapper\Annotations as ORM;
 use Wetzel\Datamapper\Support\ValueObject;
@@ -91,7 +91,7 @@ class User {
 ```
 
 ```php
-<?php namespace Examunity\Test;
+<?php namespace Acme;
 
 use Wetzel\Datamapper\Annotations as ORM;
 
