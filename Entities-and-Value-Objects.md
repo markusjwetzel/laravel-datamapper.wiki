@@ -10,12 +10,12 @@ _This is recommended, because by extending the abstract classes we don't have to
 <?php namespace Acme;
 
 use Wetzel\Datamapper\Annotations as ORM;
-use Wetzel\Datamapper\Support\Entity as BaseEntity;
+use Wetzel\Datamapper\Support\Entity;
 
 /**
  * @ORM\Entity
  */
-class User extends BaseEntity {
+class User extends Entity {
 
     /**
      * @ORM\Id
