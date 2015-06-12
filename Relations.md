@@ -2,14 +2,8 @@ This page documents the `@Relation` annotation. You can use all relationship typ
 
 ### 1. General Terms
 
-Term | Description
---- | ---
-local entity | The entity that is defined by this class.
-local key | The column key that belongs to the local entity. This is sometimes described as `otherKey` in the Laravel documentation.
-foreign entity | The related entity.
-foreign key | The column key for the foreign entity.
-
-_Note: The local and foreign column keys can reference a column in the local or foreign entity table or in case of many-to-many relations in a pivot table (more information see below)._
+* local: Everything (entity, column key) that refers to the entity, which is defined by this class, is named local (i. e. local entity or local key).
+* foreign: Everything that refers to the related entity is named foreign (i. e. foreign entity or foreign key).
 
 ### 2. Types
 
