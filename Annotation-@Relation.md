@@ -21,6 +21,8 @@ No. | Name | Description
 
 ##### 2.1.2 belongsTo
 
+This relation type auto-creates a column `{foreignName}_id` in the local table.
+
 No. | Name | Description
 --- | --- | ---
 1 | `foreignEntity` |
@@ -55,6 +57,8 @@ _see section One-To-One_
 
 ##### 2.3.1 belongsToMany
 
+This relation type auto-creates a pivot table with columns `{foreignName}_id` and `{localName}_id`.
+
 No. | Name | Description
 --- | --- | ---
 1 | `foreignEntity` |
@@ -79,6 +83,8 @@ No. | Name | Description
 5 | `localKey` |
 
 ##### 3.1.2 morphTo
+
+This relation type auto-creates the columns `{morphName}_id` and `{morphName}_type` in the local table.
 
 No. | Name | Description
 --- | --- | ---
@@ -105,6 +111,8 @@ _see section One-To-One_
 #### 3.3 Many-To-Many
 
 ##### 3.3.1 morphToMany
+
+This relation type auto-creates a pivot table with columns `{morphName}_id`, `{morphName}_type` and `{localName}_id`.
 
 No. | Name | Description
 --- | --- | ---
