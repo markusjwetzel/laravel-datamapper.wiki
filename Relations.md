@@ -70,7 +70,7 @@ No. | Name | Description
 5 | `relation` |
  | `inverse` |
 
-### 3 Polymorphic Types
+### 3. Polymorphic Types
 
 #### 3.1 One-To-One
 
