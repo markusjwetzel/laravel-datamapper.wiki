@@ -21,8 +21,8 @@ Annotation | Description
 
 Annotation | Description
 --- | ---
-`@Attribute` | See [Relationships](https://github.com/markusjwetzel/laravel-datamapper/wiki/Relation-Annotation) for more information.
+`@Attribute` | See [Relationships](https://github.com/markusjwetzel/laravel-datamapper/wiki/Relationships) for more information.
 `@Embedded` |
-`@Relation` | See [Attributes](https://github.com/markusjwetzel/laravel-datamapper/wiki/Attribute-Annotation) for more information.
+`@Relation` | See [Attributes](https://github.com/markusjwetzel/laravel-datamapper/wiki/Attributes) for more information.
 `@Versioned` |
 `@Id` |
