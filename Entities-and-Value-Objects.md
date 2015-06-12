@@ -43,7 +43,7 @@ use Wetzel\Datamapper\Annotations as ORM;
 use Wetzel\Datamapper\Support\ValueObject;
 
 /**
- * @ORM\Embeddable
+ * @ORM\ValueObject
  */
 class Email extends ValueObject {
 
@@ -96,7 +96,7 @@ class User {
 use Wetzel\Datamapper\Annotations as ORM;
 
 /**
- * @ORM\Embeddable
+ * @ORM\ValueObject
  */
 class Email {
 
