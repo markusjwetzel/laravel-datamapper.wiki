@@ -29,7 +29,7 @@ class User extends BaseEntity {
     protected $name;
 
     /**
-     * @ORM\Embedded(class="Examunity\Test\Email")
+     * @ORM\Embedded(class="Acme\Email")
      */
     protected $email;
 
@@ -83,7 +83,7 @@ class User {
     private $name;
 
     /**
-     * @ORM\Embedded(class="Examunity\Test\Email")
+     * @ORM\Embedded(class="Acme\Email")
      */
     private $email;
 
