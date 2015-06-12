@@ -108,7 +108,7 @@ No. | Name | Description
 
 _see section One-To-One_
 
-#### 3.3 Many-To-Many: morphToMany <-> n morphedByMany/morphToMany(inverse)
+#### 3.3 Many-To-Many
 
 ##### 3.3.1 morphToMany
 
