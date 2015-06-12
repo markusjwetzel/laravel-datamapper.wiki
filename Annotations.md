@@ -4,18 +4,13 @@ We tried to create annotations that are as close as possible to the Laravel Sche
 
 Annotation | Description
 --- | ---
-`@Entity` |
+`@Entity` | `morphClass` `touches` `with`
 `@ValueObject` | alias of `@Embeddable`
 `@Embeddable` |
 `@Versionable` |
 `@Table` | `name`
 `@SoftDeletes` |
 `@Timestamps` |
-`@Dates` | `attributes` not supported yet / derived from `@Attribute`?
-`@Touches` | `relations`
-`@Casts` | `attributes` not supported yet / derived from `@Attribute`?
-`@With` | `relations` not supported yet
-`@MorphClass` | `name` not supported yet
 
 ### Property Annotations
 
