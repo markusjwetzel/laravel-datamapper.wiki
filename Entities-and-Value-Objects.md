@@ -48,8 +48,6 @@ use Wetzel\Datamapper\Support\ValueObject;
 class Email extends ValueObject {
 
     /**
-     * Test var
-     * 
      * @ORM\Attribute(type="string")
      */
     protected $email;
@@ -101,8 +99,6 @@ use Wetzel\Datamapper\Annotations as ORM;
 class Email {
 
     /**
-     * Test var
-     * 
      * @ORM\Attribute(type="string")
      */
     private $email;
