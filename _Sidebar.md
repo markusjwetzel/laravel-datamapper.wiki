@@ -1,8 +1,8 @@
-0. [Home](https://github.com/markusjwetzel/laravel-datamapper/wiki/Home)
-1. [Annotations](https://github.com/markusjwetzel/laravel-datamapper/wiki/Annotations)
-1.1 [Attributes](https://github.com/markusjwetzel/laravel-datamapper/wiki/Attributes)
-1.2 [Relations](https://github.com/markusjwetzel/laravel-datamapper/wiki/Relations)
-2. [Entities and Value Objects](https://github.com/markusjwetzel/laravel-datamapper/wiki/Entities-and-Value-Objects)
-3. [Entity Manager](https://github.com/markusjwetzel/laravel-datamapper/wiki/Entity-Manager)
-4. [Presenters](https://github.com/markusjwetzel/laravel-datamapper/wiki/Presenters)
-5. [Commands](https://github.com/markusjwetzel/laravel-datamapper/wiki/Commands)
+1. [Home](https://github.com/markusjwetzel/laravel-datamapper/wiki/Home)
+2. [Annotations](https://github.com/markusjwetzel/laravel-datamapper/wiki/Annotations)<br>
+2.1 [Attributes](https://github.com/markusjwetzel/laravel-datamapper/wiki/Attributes)<br>
+2.2 [Relations](https://github.com/markusjwetzel/laravel-datamapper/wiki/Relations)
+3. [Entities and Value Objects](https://github.com/markusjwetzel/laravel-datamapper/wiki/Entities-and-Value-Objects)
+4. [Entity Manager](https://github.com/markusjwetzel/laravel-datamapper/wiki/Entity-Manager)
+5. [Presenters](https://github.com/markusjwetzel/laravel-datamapper/wiki/Presenters)
+6. [Commands](https://github.com/markusjwetzel/laravel-datamapper/wiki/Commands)
