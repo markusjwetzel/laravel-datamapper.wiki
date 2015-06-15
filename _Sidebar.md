@@ -1,4 +1,4 @@
-1. [Home](https://github.com/markusjwetzel/laravel-datamapper/wiki/Home)
+[Home](https://github.com/markusjwetzel/laravel-datamapper/wiki/Home)
 2. [Annotations](https://github.com/markusjwetzel/laravel-datamapper/wiki/Annotations)<br>
 2.1 [Attributes](https://github.com/markusjwetzel/laravel-datamapper/wiki/Attributes)<br>
 2.2 [Relationships](https://github.com/markusjwetzel/laravel-datamapper/wiki/Relationships)
