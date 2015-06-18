@@ -4,7 +4,7 @@ Type | Description
 --- | ---
 `bigIncrements` |
 `bigInteger` | Optional option `unsigned` and `autoIncrement`.
-`binary` |
+`binary` | Optional option `length`.
 `boolean` |
 `char` | Optional option `length`.
 `date` |
