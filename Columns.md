@@ -1,4 +1,4 @@
-This page documents the `@Annotation` annotation. An attribute defined with this annotation belongs to a column in the local table. You can use nearly all column types documented by the [Laravel documentation](http://laravel.com/docs/master/migrations#creating-columns).
+This page documents the `@Column` annotation. An attribute defined with this annotation belongs to a column in the local table. You can use nearly all column types documented by the [Laravel documentation](http://laravel.com/docs/master/migrations#creating-columns).
 
 Type | Description
 --- | ---
