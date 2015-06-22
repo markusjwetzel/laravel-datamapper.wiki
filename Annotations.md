@@ -19,7 +19,7 @@ All property annotations require the class annotation `@Entity`. The property an
 Annotation | Description | Require
 --- | --- | ---
 `@AutoIncrement`| | `@Column`
-`@Column` | See [Columns](https://github.com/markusjwetzel/laravel-datamapper/wiki/Columns) for more information. | `@Entity`<br>`@Embeddable`<br>`@ValueObject`
+`@Column` | See [Columns](https://github.com/markusjwetzel/laravel-datamapper/wiki/Columns) for more information. | `@Entity` or<br>`@Embeddable` or<br>`@ValueObject`
 `@Embedded` | Used to include an embedded class, required parameter `class` | `@Entity`
 `@Id` | | `@Column`
 `@Relation` | See [Relationships](https://github.com/markusjwetzel/laravel-datamapper/wiki/Relationships) for more information. | `@Entity`
