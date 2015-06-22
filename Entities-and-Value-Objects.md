@@ -2,7 +2,7 @@ There are two ways to create entities and value objects with Laravel Datamapper:
 
 ### 1. Extending abstract classes
 
-_This is recommended, because by extending the abstract classes we don't have to use PHP's ReflectionClass. PHP's ReflectionClass can slow down performance drastically when querying large datasets._
+_This is recommended, because by extending the abstract classes we don't have to use PHP's ReflectionClass. PHP's ReflectionClass can slow down performance by 5-7%._
 
 #### Example
 
