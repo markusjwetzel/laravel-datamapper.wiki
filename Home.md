@@ -1,4 +1,4 @@
-Welcome to the Laravel Data Mapper Wiki!
+Welcome to the Laravel Datamapper Wiki!
 
 1. [Home](https://github.com/markusjwetzel/laravel-datamapper/wiki/Home)
 2. [Annotations](https://github.com/markusjwetzel/laravel-datamapper/wiki/Annotations)<br>
