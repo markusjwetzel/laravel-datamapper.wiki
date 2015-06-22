@@ -40,11 +40,18 @@ class UserPresenter extends Presenter
     public function __construct(Guard $auth)
     {
         $this->hidden = ['password'];
+
+        $this->auth = $auth;
     }
 
     public function fullName()
     {
         return $this->model->firstName() . ' ' . $this->model->lastName();
+    }
+
+    public function isLoggedInUser()
+    {
+        return $this->model->id() == $this->auth->user()->id();
     }
 }
 ```
