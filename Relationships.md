@@ -1,5 +1,7 @@
 This page documents the `@Relation` annotation. You can use all relationship types and all parameters of these types that are documented by the [Laravel documentation](http://laravel.com/docs/master/eloquent-relationships).
 
+* [General Terms](#general-terms)
+
 ### General Terms
 
 Terms used for relation sides:
@@ -15,7 +17,7 @@ Terms used for entities and keys:
 
 Example: `localForeignKey` refers to a key that is not in the local table (thus it is foreign in another table), but refers to the local entity.
 
-### Types [_](#types)
+### Types
 
 In comparison to the Eloquent relationship methods every parameter of the `@Relation` annotation is named. This section shows you which parameter is mapped to which name. The first column No. in each table shows you the position of the parameter in the related Eloquent relationship method. All default values for keys or table names are the same as in Eloquent.
 
