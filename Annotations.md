@@ -1,5 +1,46 @@
 We tried to create annotations that are as close as possible to the Laravel Schema Builder and Eloquent syntax.
 
+### Example
+
+```php
+<?php
+
+use ProAI\Datamapper\Support\Entity;
+use ProAI\Datamapper\Annotations as ORM;
+
+/**
+ * These are class annotations.
+ *
+ * @ORM\Entity
+ * @ORM\Table(name="users")
+ */
+class User extends Entity
+{
+    /**
+     * These are property annotations.
+     *
+     * @ORM\Id
+     * @ORM\AutoIncrement
+     * @ORM\Column(type="increments")
+     */
+    protected $id;
+    
+    /**
+     * Some more property annotations.
+     *
+     * @ORM\Embedded(class="Acme\Models\Email")
+     */
+    protected $id;
+
+    /**
+     * Some more property annotations.
+     *
+     * @ORM\Relation(type="hasMany", foreignEntity="Acme\Models\Comment")
+     */
+    protected $comments;
+}
+```
+
 ### Class Annotations
 
 Annotation | Description | Require
@@ -18,7 +59,7 @@ Annotation | Description | Require
 --- | --- | ---
 `@AutoIncrement`| | `@Column`
 `@Column` | See [Columns](https://github.com/markusjwetzel/laravel-datamapper/wiki/Columns) for more information. |
-`@Embedded` | Used to include an embedded class |
+`@Embedded` | Used to include an embedded class, required parameter `class` |
 `@Id` | | `@Column`
 `@Relation` | See [Relationships](https://github.com/markusjwetzel/laravel-datamapper/wiki/Relationships) for more information. |
 `@Versioned` | | `@Column`
