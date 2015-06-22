@@ -14,7 +14,9 @@ Also you can define methods in a presenter to define or update attributes only f
 
 ### Serialization
 
-Presentable models can also be converted to an array or to json. Use `$model->toArray()` or `$model->toJson()` to do this. For ajax responses the models will be converted automatically to json.
+Presentable models can also be converted to an array or to json. Use `$model->toArray()` or `$model->toJson()` to do this. The attributes are converted to snake case in arrays/json, so you can access for example `$model->firstName` as `$model['first_name']` after array conversion.
+
+For AJAX responses the models will be converted automatically to json.
 
 ### Commands
 
