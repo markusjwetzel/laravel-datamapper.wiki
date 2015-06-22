@@ -1,6 +1,8 @@
 This page documents the `@Relation` annotation. You can use all relationship types and all parameters of these types that are documented by the [Laravel documentation](http://laravel.com/docs/master/eloquent-relationships).
 
 * [General Terms](#general-terms)
+* [Types](#types)
+* [Polymorphic Types](#polymorphic-types)
 
 ### General Terms
 
