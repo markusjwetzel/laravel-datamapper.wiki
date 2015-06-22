@@ -2,89 +2,111 @@ This page documents the `@Relation` annotation. You can use all relationship typ
 
 ### 1. General Terms
 
-* local: Everything (entity, column key) that refers to the entity, which is defined by this class, is named local (i. e. local entity or local key).
-* foreign: Everything that refers to the related entity is named foreign (i. e. foreign entity or foreign key).
+Terms used for relation sides:
+
+* `owning side`: The side of the relation that contains the relation information (e. g. in a 1-to-1 relation the owning side is the side that contains the foreign key).
+* `inversed side`: The other side of the relation.
+
+Terms used for entities and keys:
+
+* `related` Something named 'related' belongs to the related entity.
+* `local` Everything (entity, column key etc.) that refers to the entity, which is defined by this class, is named local (i. e. local entity or local key).
+* `foreign` The term related is used for columns in a table that do not refer to the table's model.
+
+Example: `localForeignKey` refers to a key that is not in the local table (thus it is foreign in another table), but refers to the local entity.
 
 ### 2. Types
 
 In comparison to the Eloquent relationship methods every parameter of the `@Relation` annotation is named. This section shows you which parameter is mapped to which name. The third column No. in each table shows you the position of the parameter in the related Eloquent relationship method. All default values for keys or table names are the same as in Eloquent.
 
-#### 2.1 One-To-One
+#### hasOne
 
-##### 2.1.1 hasOne
+*used for 1-to-1 relations (inversed side)*
 
 No. | Name | Description
 --- | --- | ---
-1 | `foreignEntity` |
-2 | `foreignKey` |
+1 | `relatedEntity` |
+2 | `localForeignKey` |
 3 | `localKey` |
 
-##### 2.1.2 belongsTo
+#### hasMany
 
-This relation type auto-creates a column `{foreignName}_id` in the local table.
+*used for 1-to-n relations (inversed side)*
 
 No. | Name | Description
 --- | --- | ---
-1 | `foreignEntity` |
-2 | `foreignKey` |
+1 | `relatedEntity` |
+2 | `localForeignKey` |
+3 | `localKey` |
+
+#### hasManyThrough
+
+*used for 1-to-n relations (inversed side)*
+
+No. | Name | Description
+--- | --- | ---
+1 | `relatedEntity` |
+2 | `throughEntity` |
+3 | `localForeignKey` |
+4 | `throughForeignKey` |
+
+#### belongsTo
+
+*used for 1-to-1 and 1-to-n relations (owning side)*
+
+No. | Name | Description
+--- | --- | ---
+1 | `relatedEntity` |
+2 | `relatedForeignKey` |
 3 | `localKey` |
 4 | `relation` |
 
-#### 2.2 One-To-Many
+This relation type auto-creates a column `{relatedName}_id` in the local table.
 
-##### 2.2.1 hasMany
+#### belongsToMany
 
-No. | Name | Description
---- | --- | ---
-1 | `foreignEntity` |
-2 | `foreignKey` |
-3 | `localKey` |
-
-##### 2.2.2 hasManyThrough
+*used for n-to-n relations (owning and inversed side)*
 
 No. | Name | Description
 --- | --- | ---
-1 | `foreignEntity` |
-2 | `throughEntity` |
-3 | `localKey` |
-4 | `throughKey` |
-
-##### 2.2.3 belongsTo
-
-_see section One-To-One_
-
-#### 2.3 Many-To-Many
-
-##### 2.3.1 belongsToMany
-
-This relation type auto-creates a pivot table with columns `{foreignName}_id` and `{localName}_id`.
-
-No. | Name | Description
---- | --- | ---
-1 | `foreignEntity` |
+1 | `relatedEntity` |
 2 | `pivotTable` |
-3 | `foreignKey` |
-4 | `localKey` |
+3 | `relatedPivotKey` |
+4 | `localPivotKey` |
 5 | `relation` |
  | `inverse` |
 
-### 3. Polymorphic Types
+This relation type auto-creates a pivot table with columns `{relatedName}_id` and `{localName}_id`.
 
-#### 3.1 One-To-One
+### Polymorphic Types
 
-##### 3.1.1 morphOne
+#### morphOne
+
+*used for 1-to-1 relations (inversed side)*
 
 No. | Name | Description
 --- | --- | ---
-1 | `foreignEntity` |
+1 | `relatedEntity` |
 2 | `morphName` |
 3 | `morphType` |
 4 | `morphId` |
 5 | `localKey` |
 
-##### 3.1.2 morphTo
+#### morphMany
 
-This relation type auto-creates the columns `{morphName}_id` and `{morphName}_type` in the local table.
+*used for 1-to-n relations (inversed side)*
+
+No. | Name | Description
+--- | --- | ---
+1 | `relatedEntity` |
+2 | `morphName` |
+3 | `morphType` |
+4 | `morphId` |
+5 | `localKey` |
+
+#### morphTo
+
+*used for 1-to-1 and 1-to-n relations (owning side)*
 
 No. | Name | Description
 --- | --- | ---
@@ -92,37 +114,25 @@ No. | Name | Description
 2 | `morphType` |
 3 | `morphId` |
 
-#### 3.2 One-To-Many
+This relation type auto-creates the columns `{morphName}_id` and `{morphName}_type` in the local table.
 
-##### 3.2.1 morphMany
+#### morphToMany
+
+*used for n-to-n relations (owning side and inversed side)*
 
 No. | Name | Description
 --- | --- | ---
-1 | `foreignEntity` |
+1 | `relatedEntity` |
 2 | `morphName` |
-3 | `morphType` |
-4 | `morphId` |
-5 | `localKey` |
-
-##### 3.2.2 morphTo
-
-_see section One-To-One_
-
-#### 3.3 Many-To-Many
-
-##### 3.3.1 morphToMany
+3 | `pivotTable` |
+4 | `relatedPivotKey` |
+5 | `localPivotKey` |
+6 | `inverse` |
 
 This relation type auto-creates a pivot table with columns `{morphName}_id`, `{morphName}_type` and `{localName}_id`.
 
-No. | Name | Description
---- | --- | ---
-1 | `foreignEntity` |
-2 | `morphName` |
-3 | `pivotTable` |
-4 | `foreignKey` |
-5 | `localKey` |
-6 | `inverse` |
+#### morphedByMany
 
-##### 3.3.2 morphedByMany
+*used for n-to-n relations (inversed side)*
 
-_morphedByMany is just an alias of morphToMany. It has the same parameters except inverse, which is set to true._
+morphedByMany is just an alias of morphToMany. It has the same parameters except inverse, which is set to true.
