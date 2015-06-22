@@ -112,7 +112,7 @@ Example for a `User` entity (inversed side):
 @Relation(type="belongsToMany", relatedEntity="Acme\Models\Role", inverse=true)
 ```
 
-### Polymorphic Types
+### 3. Polymorphic Types
 
 #### morphOne
 
