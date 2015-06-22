@@ -29,7 +29,7 @@ Example for a string column:
 @Column(type="string")
 ```
 
-Example for an integer auto-increment primary key (use this instead of not supported `increments` and `bigIncrements` types):
+Example for an integer auto-increment primary key (use this instead of the not supported `increments` and `bigIncrements` types):
 ```
 @Id
 @AutoIncrement
