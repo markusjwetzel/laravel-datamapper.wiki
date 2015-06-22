@@ -17,8 +17,9 @@ We try to support all column types defined by the Laravel Schema Builder. Unfort
 - `double`
 - `json`
 - `jsonb`
+- `timestamp`
 
-As we have already pointed out Laravel also uses Doctrine DBAL, so these column types are not supported by the `change()` function, too. In Addition the `change()` function does not support the `timestamp` and `char` column types.
+As we have already pointed out Laravel also uses Doctrine DBAL, so these column types are not supported by the `change()` function, too. In Addition the `change()` function does not support the `char` column types.
 
 ### Adding custom column types
 
