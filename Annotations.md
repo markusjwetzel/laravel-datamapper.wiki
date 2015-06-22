@@ -2,7 +2,7 @@ We tried to create annotations that are as close as possible to the Laravel Sche
 
 ### Class Annotations
 
-Annotation | Description | Requires
+Annotation | Description | Require
 --- | --- | ---
 `@Embeddable` | Used to define embedded classes (i. e. value objects)
 `@Entity` | Used to define entities, optional parameters `morphClass`, `touches` and `with`
@@ -14,7 +14,7 @@ Annotation | Description | Requires
 
 ### Property Annotations
 
-Annotation | Description | Requires
+Annotation | Description | Require
 --- | --- | ---
 `@AutoIncrement`| | `@Column`
 `@Column` | See [Columns](https://github.com/markusjwetzel/laravel-datamapper/wiki/Columns) for more information. |
