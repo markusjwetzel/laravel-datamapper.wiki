@@ -1,6 +1,6 @@
 This page documents the `@Column` annotation. An attribute defined with this annotation belongs to a column in the local table. You can use nearly all column types documented by the [Laravel documentation](http://laravel.com/docs/master/migrations#creating-columns).
 
-### 1. Types
+### Types
 
 Type | Description
 --- | ---
@@ -22,7 +22,7 @@ Type | Description
 `text` |
 `time` |
 
-### 2. Examples
+### Examples
 
 Example for a string column:
 ```
