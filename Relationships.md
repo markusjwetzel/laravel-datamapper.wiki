@@ -17,7 +17,7 @@ Example: `localForeignKey` refers to a key that is not in the local table (thus 
 
 ### 2. Types
 
-In comparison to the Eloquent relationship methods every parameter of the `@Relation` annotation is named. This section shows you which parameter is mapped to which name. The third column No. in each table shows you the position of the parameter in the related Eloquent relationship method. All default values for keys or table names are the same as in Eloquent.
+In comparison to the Eloquent relationship methods every parameter of the `@Relation` annotation is named. This section shows you which parameter is mapped to which name. The first column No. in each table shows you the position of the parameter in the related Eloquent relationship method. All default values for keys or table names are the same as in Eloquent.
 
 #### hasOne
 
@@ -26,8 +26,13 @@ In comparison to the Eloquent relationship methods every parameter of the `@Rela
 No. | Name | Description
 --- | --- | ---
 1 | `relatedEntity` |
-2 | `localForeignKey` |
-3 | `localKey` |
+2 | `localForeignKey` | optional
+3 | `localKey` | optional
+
+Example for a `User` entity:
+```
+@Relation(type="hasOne", relatedEntity="Acme\Models\Phone")
+```
 
 #### hasMany
 
@@ -36,8 +41,13 @@ No. | Name | Description
 No. | Name | Description
 --- | --- | ---
 1 | `relatedEntity` |
-2 | `localForeignKey` |
-3 | `localKey` |
+2 | `localForeignKey` | optional
+3 | `localKey` | optional
+
+Example for a `User` entity:
+```
+@Relation(type="hasMany", relatedEntity="Acme\Models\Comment")
+```
 
 #### hasManyThrough
 
@@ -47,8 +57,13 @@ No. | Name | Description
 --- | --- | ---
 1 | `relatedEntity` |
 2 | `throughEntity` |
-3 | `localForeignKey` |
-4 | `throughForeignKey` |
+3 | `localForeignKey` | optional
+4 | `throughForeignKey` | optional
+
+Example for a `Country` entity:
+```
+@Relation(type="hasManyThrough", relatedEntity="Acme\Models\Post", throughEntity="Acme\Models\User")
+```
 
 #### belongsTo
 
@@ -57,11 +72,21 @@ No. | Name | Description
 No. | Name | Description
 --- | --- | ---
 1 | `relatedEntity` |
-2 | `relatedForeignKey` |
-3 | `localKey` |
-4 | `relation` |
+2 | `relatedForeignKey` | optional
+3 | `localKey` | optional
+4 | `relation` | optional
 
 This relation type auto-creates a column `{relatedName}_id` in the local table.
+
+Example for a `Phone` entity (1-to-1):
+```
+@Relation(type="belongsTo", relatedEntity="Acme\Models\User")
+```
+
+Example for a `Comment` entity (1-to-n):
+```
+@Relation(type="belongsTo", relatedEntity="Acme\Models\User")
+```
 
 #### belongsToMany
 
@@ -70,13 +95,22 @@ This relation type auto-creates a column `{relatedName}_id` in the local table.
 No. | Name | Description
 --- | --- | ---
 1 | `relatedEntity` |
-2 | `pivotTable` |
-3 | `relatedPivotKey` |
-4 | `localPivotKey` |
-5 | `relation` |
- | `inverse` |
+2 | `pivotTable` | optional
+3 | `relatedPivotKey` | optional
+4 | `localPivotKey` | optional
+5 | `relation` | optional
+ | `inverse` | optional
 
 This relation type auto-creates a pivot table with columns `{relatedName}_id` and `{localName}_id`.
+
+Example for a `Role` entity (owning side):
+```
+@Relation(type="belongsToMany", relatedEntity="Acme\Models\User")
+```
+Example for a `User` entity (inversed side):
+```
+@Relation(type="belongsToMany", relatedEntity="Acme\Models\Role", inverse=true)
+```
 
 ### Polymorphic Types
 
@@ -87,10 +121,10 @@ This relation type auto-creates a pivot table with columns `{relatedName}_id` an
 No. | Name | Description
 --- | --- | ---
 1 | `relatedEntity` |
-2 | `morphName` |
-3 | `morphType` |
-4 | `morphId` |
-5 | `localKey` |
+2 | `morphName` | optional
+3 | `morphType` | optional
+4 | `morphId` | optional
+5 | `localKey` | optional
 
 #### morphMany
 
@@ -99,10 +133,10 @@ No. | Name | Description
 No. | Name | Description
 --- | --- | ---
 1 | `relatedEntity` |
-2 | `morphName` |
-3 | `morphType` |
-4 | `morphId` |
-5 | `localKey` |
+2 | `morphName` | optional
+3 | `morphType` | optional
+4 | `morphId` | optional
+5 | `localKey` | optional
 
 #### morphTo
 
@@ -110,9 +144,9 @@ No. | Name | Description
 
 No. | Name | Description
 --- | --- | ---
-1 | `morphName` |
-2 | `morphType` |
-3 | `morphId` |
+1 | `morphName` | optional
+2 | `morphType` | optional
+3 | `morphId` | optional
 
 This relation type auto-creates the columns `{morphName}_id` and `{morphName}_type` in the local table.
 
@@ -123,11 +157,11 @@ This relation type auto-creates the columns `{morphName}_id` and `{morphName}_ty
 No. | Name | Description
 --- | --- | ---
 1 | `relatedEntity` |
-2 | `morphName` |
-3 | `pivotTable` |
-4 | `relatedPivotKey` |
-5 | `localPivotKey` |
-6 | `inverse` |
+2 | `morphName` | optional
+3 | `pivotTable` | optional
+4 | `relatedPivotKey` | optional
+5 | `localPivotKey` | optional
+6 | `inverse` | optional
 
 This relation type auto-creates a pivot table with columns `{morphName}_id`, `{morphName}_type` and `{localName}_id`.
 
