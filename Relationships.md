@@ -2,7 +2,17 @@ This page documents the `@Relation` annotation. You can use all relationship typ
 
 * [General Terms](#general-terms)
 * [Types](#types)
+  * [hasOne](#hasone)
+  * [hasMany](#hasmany)
+  * [hasManyThrough](#hasmanythrough)
+  * [belongsTo](#belongsto)
+  * [belongsToMany](#belongstomany)
 * [Polymorphic Types](#polymorphic-types)
+  * [morphOne](#morphone)
+  * [morphMany](#morphmany)
+  * [morphTo](#morphto)
+  * [morphToMany](#morphtomany)
+  * [morphedByMany](#morphedbymany)
 
 ### General Terms
 
