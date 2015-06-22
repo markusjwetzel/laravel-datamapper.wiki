@@ -55,7 +55,7 @@ class User extends Entity
      *
      * @ORM\Embedded(class="Acme\Models\Email")
      */
-    protected $id;
+    protected $email;
 
     /**
      * Some more property annotations.
