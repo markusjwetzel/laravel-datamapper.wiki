@@ -6,7 +6,7 @@ Type | Description
 --- | ---
 `bigIncrements` |
 `bigInteger` | Optional parameters `unsigned` and `autoIncrement`.
-`binary` | Optional parameter `length`.
+`binary` | Optional parameters `length` and `fixed`.
 `boolean` |
 `char` | Optional parameter `length`.
 `date` |
