@@ -58,7 +58,7 @@ class User extends Entity
     /**
      * Some more property annotations.
      *
-     * @ORM\Relation(type="hasMany", foreignEntity="Acme\Models\Comment")
+     * @ORM\Relation(type="hasMany", relatedEntity="Acme\Models\Comment")
      */
     protected $comments;
 }
