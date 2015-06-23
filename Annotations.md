@@ -14,8 +14,6 @@ Annotation | Description | Require
 
 ### Property Annotations
 
-All property annotations require the class annotation `@Entity`, `@Embeddable` or `@ValueObject`.
-
 Annotation | Description | Require
 --- | --- | ---
 `@AutoIncrement`| | `@Column`
