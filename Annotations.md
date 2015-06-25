@@ -6,7 +6,6 @@ Annotation | Description | Require
 --- | --- | ---
 `@Embeddable` | Used to define embedded classes (i. e. value objects)
 `@Entity` | Used to define entities, optional parameters `morphClass`, `touches` and `with`
-`@ValueObject` | Alias of `@Embeddable`
 `@SoftDeletes` | | `@Entity`
 `@Table` | Optional parameter `name` | `@Entity`
 `@Timestamps` | | `@Entity`
