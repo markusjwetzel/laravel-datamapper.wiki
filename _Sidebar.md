@@ -4,5 +4,6 @@
 2.2 [Relationships](https://github.com/markusjwetzel/laravel-datamapper/wiki/Relationships)
 3. [Entities and Value Objects](https://github.com/markusjwetzel/laravel-datamapper/wiki/Entities-and-Value-Objects)
 4. [Entity Manager](https://github.com/markusjwetzel/laravel-datamapper/wiki/Entity-Manager)
-6. [Commands](https://github.com/markusjwetzel/laravel-datamapper/wiki/Commands)
-5. [Extension: Presenters](https://github.com/markusjwetzel/laravel-datamapper/wiki/Presenters)
+5. [Commands](https://github.com/markusjwetzel/laravel-datamapper/wiki/Commands)
+
+6. [Extension: Presenters](https://github.com/markusjwetzel/laravel-datamapper/wiki/Presenters)
