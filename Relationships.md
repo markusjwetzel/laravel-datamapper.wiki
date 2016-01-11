@@ -113,7 +113,7 @@ No. | Name | Description
 3 | `relatedPivotKey` | optional
 4 | `localPivotKey` | optional
 5 | `relation` | optional
- | `inverse` | optional
+6 | `inverse` | optional
 
 This relation type auto-creates a pivot table with columns `{relatedName}_id` and `{localName}_id`.
 
