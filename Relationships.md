@@ -22,6 +22,10 @@ This page documents the `@Relation` annotation. You can use all relationship typ
 
 #### General Terms
 
+##### General Terms
+
+###### General Terms
+
 Terms used for relation sides:
 
 * `owning side`: The side of the relation that contains the relation information (e. g. in a 1-to-1 relation the owning side is the side that contains the foreign key).
