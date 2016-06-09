@@ -14,7 +14,13 @@ This page documents the `@Relation` annotation. You can use all relationship typ
   * [morphToMany](#morphtomany)
   * [morphedByMany](#morphedbymany)
 
+# General Terms
+
+## General Terms
+
 ### General Terms
+
+#### General Terms
 
 Terms used for relation sides:
 
